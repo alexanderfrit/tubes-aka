@@ -1,0 +1,17 @@
+# LMS assignment captures & local working notes
+FireShot Capture*.pdf
+POSTER.md
+Screenshot 2026-12-08*.png
+
+# Uncompressed dataset & local compiled artifacts
+data/hotel_bookings.csv
+build/
+web/node_modules/
+web/dist/
+web/public/wasm/
+web/public/data/
+
+# OS & logs
+.DS_Store
+Thumbs.db
+*.log

@@ -1,0 +1,82 @@
+name: Deploy True C++ WASM & Liquid Glass UI to GitHub Pages
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Setup Emscripten SDK
+        uses: mymindstorm/setup-emsdk@v14
+        with:
+          version: "latest"
+
+      - name: Extract Hotel Booking Demand dataset & prepare static assets
+        run: |
+          mkdir -p data
+          unzip -o hotel_bookings.csv.zip -d data
+          node scripts/prepare_static_assets.mjs
+
+      - name: Compile True C++ Strategy Pattern & Engine to WebAssembly
+        run: |
+          mkdir -p web/public/wasm
+          em++ -std=c++17 -O2 -fno-optimize-sibling-calls -lembind \
+            -sMODULARIZE=1 -sEXPORT_ES6=1 -sEXPORT_NAME=createHotelEngine \
+            -sENVIRONMENT=worker,web \
+            -sALLOW_MEMORY_GROWTH=1 -sINITIAL_MEMORY=67108864 -sMAXIMUM_MEMORY=536870912 \
+            -sSTACK_SIZE=16777216 \
+            src/engine/PerekamAnimasi.cpp \
+            src/engine/wasm_bridge.cpp \
+            -o web/public/wasm/hotel_engine.js
+
+      - name: Install web dependencies & typecheck
+        working-directory: web
+        run: |
+          npm ci || npm install
+          npx tsc -p tsconfig.app.json --noEmit
+
+      - name: Build static bundle (True C++ WASM mode)
+        working-directory: web
+        env:
+          VITE_BASE_PATH: /tubes-aka/
+          VITE_ENGINE_MODE: wasm
+        run: npx vite build
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: web/dist
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

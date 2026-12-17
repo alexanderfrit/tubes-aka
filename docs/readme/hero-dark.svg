@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Grand Search Desk — Dark Obsidian Liquid Glass Hero">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      @keyframes floatA {
+        0%, 100% { transform: translate(0px, 0px) scale(1); }
+        50% { transform: translate(26px, -14px) scale(1.06); }
+      }
+      @keyframes floatB {
+        0%, 100% { transform: translate(0px, 0px) scale(1); }
+        50% { transform: translate(-22px, 16px) scale(0.95); }
+      }
+      @keyframes sweep {
+        0% { transform: translateX(-520px); opacity: 0; }
+        25% { opacity: 0.45; }
+        70% { opacity: 0.28; }
+        100% { transform: translateX(1320px); opacity: 0; }
+      }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.45; }
+      }
+      .orbA { animation: floatA 9s ease-in-out infinite; transform-origin: 210px 110px; }
+      .orbB { animation: floatB 11s ease-in-out infinite; transform-origin: 990px 230px; }
+      .shimmer { animation: sweep 6.8s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+      .dot { animation: pulseDot 2.4s ease-in-out infinite; }
+    </style>
+
+    <linearGradient id="bgDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070a10"/>
+      <stop offset="52%" stop-color="#0b111c"/>
+      <stop offset="100%" stop-color="#110b16"/>
+    </linearGradient>
+
+    <radialGradient id="orbCoralD" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fb7185" stop-opacity="0.34"/>
+      <stop offset="60%" stop-color="#e11d48" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#e11d48" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="orbTealD" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.32"/>
+      <stop offset="60%" stop-color="#38bdf8" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="orbSkyD" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="glassBodyD" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.09"/>
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.06"/>
+    </linearGradient>
+
+    <linearGradient id="rimDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.38"/>
+      <stop offset="35%" stop-color="#fb7185" stop-opacity="0.40"/>
+      <stop offset="70%" stop-color="#2dd4bf" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.28"/>
+    </linearGradient>
+
+    <linearGradient id="brandGradD" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fda4af"/>
+      <stop offset="50%" stop-color="#7dd3fc"/>
+      <stop offset="100%" stop-color="#5eead4"/>
+    </linearGradient>
+
+    <linearGradient id="sweepGradD" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+
+    <clipPath id="cardClipD">
+      <rect x="24" y="20" width="1152" height="320" rx="28"/>
+    </clipPath>
+
+    <filter id="cardShadowD" x="-10%" y="-15%" width="120%" height="135%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#000000" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="360" rx="24" fill="url(#bgDark)"/>
+
+  <g clip-path="url(#cardClipD)">
+    <rect x="24" y="20" width="1152" height="320" rx="28" fill="url(#bgDark)"/>
+    <circle class="orbA" cx="205" cy="115" r="220" fill="url(#orbCoralD)"/>
+    <circle class="orbB" cx="980" cy="240" r="240" fill="url(#orbTealD)"/>
+    <circle cx="620" cy="48" r="190" fill="url(#orbSkyD)"/>
+  </g>
+
+  <g filter="url(#cardShadowD)">
+    <rect x="24" y="20" width="1152" height="320" rx="28" fill="url(#glassBodyD)" stroke="url(#rimDark)" stroke-width="1.4"/>
+  </g>
+
+  <g clip-path="url(#cardClipD)">
+    <polygon class="shimmer" points="0,0 180,0 60,360 -120,360" fill="url(#sweepGradD)"/>
+    <line x1="80" y1="21.5" x2="1120" y2="21.5" stroke="#ffffff" stroke-opacity="0.34" stroke-width="1.2"/>
+  </g>
+
+  <g>
+    <rect x="64" y="54" width="332" height="32" rx="16" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.18"/>
+    <circle class="dot" cx="84" cy="70" r="4.5" fill="#34d399"/>
+    <text x="98" y="74.5" class="mono" font-size="12" font-weight="600" fill="#f1f5f9">SOAL NO. 45 · TRUE C++ WEBASSEMBLY · S1SE-09-01</text>
+  </g>
+
+  <g>
+    <rect x="942" y="54" width="194" height="32" rx="16" fill="#2dd4bf" fill-opacity="0.14" stroke="#2dd4bf" stroke-opacity="0.36"/>
+    <text x="1039" y="74.5" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#5eead4">O(n)  vs  O(log n)</text>
+  </g>
+
+  <text x="64" y="148" class="sans" font-size="50" font-weight="800" letter-spacing="-1.2" fill="url(#brandGradD)">Grand Search Desk</text>
+  <text x="66" y="182" class="sans" font-size="19" font-weight="600" fill="#f8fafc">Perbandingan Linear Search (Iteratif) vs Binary Search (Rekursif)</text>
+  <text x="66" y="208" class="sans" font-size="14.5" font-weight="500" fill="#94a3b8">Pencarian Reservasi Hotel Berbasis Strategy Pattern C++17 · Live Code Tracer · WebGL2 Liquid Glass UI</text>
+
+  <g transform="translate(64, 240)">
+    <rect x="0" y="0" width="250" height="68" rx="18" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.15"/>
+    <line x1="20" y1="1.2" x2="230" y2="1.2" stroke="#ffffff" stroke-opacity="0.28"/>
+    <text x="18" y="24" class="sans" font-size="11.5" font-weight="600" fill="#94a3b8">DATASET ASLI + BOOTSTRAP</text>
+    <text x="18" y="51" class="mono" font-size="21" font-weight="700" fill="#f8fafc">119.390 – 500k</text>
+  </g>
+
+  <g transform="translate(334, 240)">
+    <rect x="0" y="0" width="242" height="68" rx="18" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.15"/>
+    <line x1="20" y1="1.2" x2="222" y2="1.2" stroke="#ffffff" stroke-opacity="0.28"/>
+    <text x="18" y="24" class="sans" font-size="11.5" font-weight="600" fill="#94a3b8">DISTRIBUSI TARGET</text>
+    <text x="18" y="51" class="mono" font-size="21" font-weight="700" fill="#fda4af">178 Kode Negara</text>
+  </g>
+
+  <g transform="translate(596, 240)">
+    <rect x="0" y="0" width="256" height="68" rx="18" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.15"/>
+    <line x1="20" y1="1.2" x2="236" y2="1.2" stroke="#ffffff" stroke-opacity="0.28"/>
+    <text x="18" y="24" class="sans" font-size="11.5" font-weight="600" fill="#94a3b8">WORST CASE (n = 119.390)</text>
+    <text x="18" y="51" class="mono" font-size="21" font-weight="700" fill="#5eead4">17 vs 119.390</text>
+  </g>
+
+  <g transform="translate(872, 240)">
+    <rect x="0" y="0" width="264" height="68" rx="18" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.15"/>
+    <line x1="20" y1="1.2" x2="244" y2="1.2" stroke="#ffffff" stroke-opacity="0.28"/>
+    <text x="18" y="24" class="sans" font-size="11.5" font-weight="600" fill="#94a3b8">SPEEDUP &amp; TITIK IMPAS</text>
+    <text x="18" y="51" class="mono" font-size="21" font-weight="700" fill="#7dd3fc">7.673× · k* ≈ 889</text>
+  </g>
+</svg>

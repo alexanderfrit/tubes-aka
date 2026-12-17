@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-label="Fitur Utama Grand Search Desk Dark">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+    <linearGradient id="cardBgD" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141b29" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#0b101b" stop-opacity="0.92"/>
+    </linearGradient>
+    <filter id="bentoShadowD" x="-10%" y="-15%" width="120%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#bentoShadowD)">
+    <!-- Card 1 -->
+    <g transform="translate(12, 14)">
+      <rect x="0" y="0" width="282" height="190" rx="22" fill="url(#cardBgD)" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1.2"/>
+      <line x1="22" y1="1.3" x2="260" y2="1.3" stroke="#ffffff" stroke-opacity="0.28"/>
+      <rect x="20" y="20" width="112" height="24" rx="12" fill="#fb7185" fill-opacity="0.16" stroke="#fb7185" stroke-opacity="0.34"/>
+      <text x="76" y="36" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#fda4af">TAB 1 · CARI TAMU</text>
+      <text x="20" y="76" class="sans" font-size="18" font-weight="700" fill="#f8fafc">Pencarian n Bebas</text>
+      <text x="20" y="102" class="sans" font-size="13" fill="#cbd5e1">Input n bebas (1–500.000 baris),</text>
+      <text x="20" y="121" class="sans" font-size="13" fill="#cbd5e1">lensa vertikal Top 7 Negara,</text>
+      <text x="20" y="140" class="sans" font-size="13" fill="#cbd5e1">tabel reservasi + dialog detail.</text>
+      <text x="20" y="170" class="mono" font-size="11" font-weight="600" fill="#94a3b8">O(n) vs MergeSort + O(log n)</text>
+    </g>
+
+    <!-- Card 2 -->
+    <g transform="translate(310, 14)">
+      <rect x="0" y="0" width="282" height="190" rx="22" fill="url(#cardBgD)" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1.2"/>
+      <line x1="22" y1="1.3" x2="260" y2="1.3" stroke="#ffffff" stroke-opacity="0.28"/>
+      <rect x="20" y="20" width="124" height="24" rx="12" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8" stroke-opacity="0.34"/>
+      <text x="82" y="36" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#7dd3fc">TAB 2 · LIVE TRACER</text>
+      <text x="20" y="76" class="sans" font-size="18" font-weight="700" fill="#f8fafc">Lensa WebGL2 &amp; Kode</text>
+      <text x="20" y="102" class="sans" font-size="13" fill="#cbd5e1">Eksekusi C++ baris demi baris,</text>
+      <text x="20" y="121" class="sans" font-size="13" fill="#cbd5e1">pita conveyor Linear, dan zoom</text>
+      <text x="20" y="140" class="sans" font-size="13" fill="#cbd5e1">bertahap Binary + Reset Zoom.</text>
+      <text x="20" y="170" class="mono" font-size="11" font-weight="600" fill="#94a3b8">LinearSearch.h · BinarySearch.h</text>
+    </g>
+
+    <!-- Card 3 -->
+    <g transform="translate(608, 14)">
+      <rect x="0" y="0" width="282" height="190" rx="22" fill="url(#cardBgD)" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1.2"/>
+      <line x1="22" y1="1.3" x2="260" y2="1.3" stroke="#ffffff" stroke-opacity="0.28"/>
+      <rect x="20" y="20" width="124" height="24" rx="12" fill="#2dd4bf" fill-opacity="0.16" stroke="#2dd4bf" stroke-opacity="0.34"/>
+      <text x="82" y="36" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#5eead4">TAB 3 · GRAFIK &amp; UJI</text>
+      <text x="20" y="76" class="sans" font-size="18" font-weight="700" fill="#f8fafc">Benchmark Empiris</text>
+      <text x="20" y="102" class="sans" font-size="13" fill="#cbd5e1">Skala Soal 45, Skala Penuh, &amp;</text>
+      <text x="20" y="121" class="sans" font-size="13" fill="#cbd5e1">mode Kustom (1–15 titik uji) +</text>
+      <text x="20" y="140" class="sans" font-size="13" fill="#cbd5e1">ekspor grafik PNG kontekstual.</text>
+      <text x="20" y="170" class="mono" font-size="11" font-weight="600" fill="#94a3b8">Best · Average · Worst Case</text>
+    </g>
+
+    <!-- Card 4 -->
+    <g transform="translate(906, 14)">
+      <rect x="0" y="0" width="282" height="190" rx="22" fill="url(#cardBgD)" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1.2"/>
+      <line x1="22" y1="1.3" x2="260" y2="1.3" stroke="#ffffff" stroke-opacity="0.28"/>
+      <rect x="20" y="20" width="152" height="24" rx="12" fill="#fbbf24" fill-opacity="0.16" stroke="#fbbf24" stroke-opacity="0.34"/>
+      <text x="96" y="36" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#fcd34d">TAB 4 · KEPUTUSAN ADR</text>
+      <text x="20" y="76" class="sans" font-size="18" font-weight="700" fill="#f8fafc">Titik Impas k* &amp; Kode</text>
+      <text x="20" y="102" class="sans" font-size="13" fill="#cbd5e1">Simulator interaktif k kueri vs</text>
+      <text x="20" y="121" class="sans" font-size="13" fill="#cbd5e1">biaya MergeSort awal, serta</text>
+      <text x="20" y="140" class="sans" font-size="13" fill="#cbd5e1">4 file C++ Strategy Pattern.</text>
+      <text x="20" y="170" class="mono" font-size="11" font-weight="600" fill="#94a3b8">k* = T_sort / (T_lin - T_bin)</text>
+    </g>
+  </g>
+</svg>

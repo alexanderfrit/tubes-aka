@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Grand Search Desk — Apple Frost Liquid Glass Hero">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      @keyframes floatA {
+        0%, 100% { transform: translate(0px, 0px) scale(1); }
+        50% { transform: translate(26px, -14px) scale(1.06); }
+      }
+      @keyframes floatB {
+        0%, 100% { transform: translate(0px, 0px) scale(1); }
+        50% { transform: translate(-22px, 16px) scale(0.95); }
+      }
+      @keyframes sweep {
+        0% { transform: translateX(-520px); opacity: 0; }
+        25% { opacity: 0.72; }
+        70% { opacity: 0.45; }
+        100% { transform: translateX(1320px); opacity: 0; }
+      }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.42; }
+      }
+      .orbA { animation: floatA 9s ease-in-out infinite; transform-origin: 210px 110px; }
+      .orbB { animation: floatB 11s ease-in-out infinite; transform-origin: 990px 230px; }
+      .shimmer { animation: sweep 6.8s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+      .dot { animation: pulseDot 2.4s ease-in-out infinite; }
+    </style>
+
+    <linearGradient id="bgLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fbff"/>
+      <stop offset="50%" stop-color="#eef5ff"/>
+      <stop offset="100%" stop-color="#fdf4f7"/>
+    </linearGradient>
+
+    <radialGradient id="orbCoral" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fb7185" stop-opacity="0.46"/>
+      <stop offset="60%" stop-color="#fda4af" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#fda4af" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="orbTeal" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#14b8a6" stop-opacity="0.42"/>
+      <stop offset="60%" stop-color="#38bdf8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="orbSky" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#60a5fa" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="glassBody" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.82"/>
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#f8fafc" stop-opacity="0.72"/>
+    </linearGradient>
+
+    <linearGradient id="rimLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.96"/>
+      <stop offset="35%" stop-color="#fda4af" stop-opacity="0.55"/>
+      <stop offset="70%" stop-color="#5eead4" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.88"/>
+    </linearGradient>
+
+    <linearGradient id="brandGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e11d48"/>
+      <stop offset="50%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#0d9488"/>
+    </linearGradient>
+
+    <linearGradient id="sweepGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+
+    <clipPath id="cardClip">
+      <rect x="24" y="20" width="1152" height="320" rx="28"/>
+    </clipPath>
+
+    <filter id="cardShadow" x="-10%" y="-15%" width="120%" height="135%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#0f172a" flood-opacity="0.10"/>
+    </filter>
+    <filter id="pillBlur" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+
+  <!-- Outer Backdrop -->
+  <rect width="1200" height="360" rx="24" fill="url(#bgLight)"/>
+
+  <!-- Ambient Liquid Caustic Orbs -->
+  <g clip-path="url(#cardClip)">
+    <rect x="24" y="20" width="1152" height="320" rx="28" fill="url(#bgLight)"/>
+    <circle class="orbA" cx="205" cy="115" r="215" fill="url(#orbCoral)"/>
+    <circle class="orbB" cx="980" cy="240" r="235" fill="url(#orbTeal)"/>
+    <circle cx="620" cy="50" r="190" fill="url(#orbSky)"/>
+  </g>
+
+  <!-- Main Liquid Glass Panel -->
+  <g filter="url(#cardShadow)">
+    <rect x="24" y="20" width="1152" height="320" rx="28" fill="url(#glassBody)" stroke="url(#rimLight)" stroke-width="1.6"/>
+  </g>
+
+  <!-- Specular Sheen Sweep inside Glass -->
+  <g clip-path="url(#cardClip)">
+    <polygon class="shimmer" points="0,0 180,0 60,360 -120,360" fill="url(#sweepGrad)"/>
+    <line x1="80" y1="21.5" x2="1120" y2="21.5" stroke="#ffffff" stroke-opacity="0.95" stroke-width="1.5"/>
+  </g>
+
+  <!-- Top Badge & Algo Tag -->
+  <g filter="url(#pillBlur)">
+    <rect x="64" y="54" width="332" height="32" rx="16" fill="#ffffff" fill-opacity="0.88" stroke="#0f172a" stroke-opacity="0.09"/>
+    <circle class="dot" cx="84" cy="70" r="4.5" fill="#10b981"/>
+    <text x="98" y="74.5" class="mono" font-size="12" font-weight="600" fill="#0f172a">SOAL NO. 45 · TRUE C++ WEBASSEMBLY · S1SE-09-01</text>
+  </g>
+
+  <g filter="url(#pillBlur)">
+    <rect x="942" y="54" width="194" height="32" rx="16" fill="#0d9488" fill-opacity="0.11" stroke="#0d9488" stroke-opacity="0.30"/>
+    <text x="1039" y="74.5" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#0f766e">O(n)  vs  O(log n)</text>
+  </g>
+
+  <!-- Main Title & Subtitle -->
+  <text x="64" y="148" class="sans" font-size="50" font-weight="800" letter-spacing="-1.2" fill="url(#brandGrad)">Grand Search Desk</text>
+  <text x="66" y="182" class="sans" font-size="19" font-weight="600" fill="#1e293b">Perbandingan Linear Search (Iteratif) vs Binary Search (Rekursif)</text>
+  <text x="66" y="208" class="sans" font-size="14.5" font-weight="500" fill="#475569">Pencarian Reservasi Hotel Berbasis Strategy Pattern C++17 · Live Code Tracer · WebGL2 Liquid Glass UI</text>
+
+  <!-- 4 Glass KPI Pills -->
+  <g transform="translate(64, 240)" filter="url(#pillBlur)">
+    <rect x="0" y="0" width="250" height="68" rx="18" fill="#ffffff" fill-opacity="0.82" stroke="#0f172a" stroke-opacity="0.08"/>
+    <line x1="20" y1="1.2" x2="230" y2="1.2" stroke="#ffffff" stroke-opacity="0.9"/>
+    <text x="18" y="24" class="sans" font-size="11.5" font-weight="600" fill="#64748b">DATASET ASLI + BOOTSTRAP</text>
+    <text x="18" y="51" class="mono" font-size="21" font-weight="700" fill="#0f172a">119.390 – 500k</text>
+  </g>
+
+  <g transform="translate(334, 240)" filter="url(#pillBlur)">
+    <rect x="0" y="0" width="242" height="68" rx="18" fill="#ffffff" fill-opacity="0.82" stroke="#0f172a" stroke-opacity="0.08"/>
+    <line x1="20" y1="1.2" x2="222" y2="1.2" stroke="#ffffff" stroke-opacity="0.9"/>
+    <text x="18" y="24" class="sans" font-size="11.5" font-weight="600" fill="#64748b">DISTRIBUSI TARGET</text>
+    <text x="18" y="51" class="mono" font-size="21" font-weight="700" fill="#e11d48">178 Kode Negara</text>
+  </g>
+
+  <g transform="translate(596, 240)" filter="url(#pillBlur)">
+    <rect x="0" y="0" width="256" height="68" rx="18" fill="#ffffff" fill-opacity="0.82" stroke="#0f172a" stroke-opacity="0.08"/>
+    <line x1="20" y1="1.2" x2="236" y2="1.2" stroke="#ffffff" stroke-opacity="0.9"/>
+    <text x="18" y="24" class="sans" font-size="11.5" font-weight="600" fill="#64748b">WORST CASE (n = 119.390)</text>
+    <text x="18" y="51" class="mono" font-size="21" font-weight="700" fill="#0d9488">17 vs 119.390</text>
+  </g>
+
+  <g transform="translate(872, 240)" filter="url(#pillBlur)">
+    <rect x="0" y="0" width="264" height="68" rx="18" fill="#ffffff" fill-opacity="0.82" stroke="#0f172a" stroke-opacity="0.08"/>
+    <line x1="20" y1="1.2" x2="244" y2="1.2" stroke="#ffffff" stroke-opacity="0.9"/>
+    <text x="18" y="24" class="sans" font-size="11.5" font-weight="600" fill="#64748b">SPEEDUP &amp; TITIK IMPAS</text>
+    <text x="18" y="51" class="mono" font-size="21" font-weight="700" fill="#0284c7">7.673× · k* ≈ 889</text>
+  </g>
+</svg>

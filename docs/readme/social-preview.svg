@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" role="img" aria-label="Grand Search Desk — GitHub Social Preview">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+    <linearGradient id="spBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050810"/>
+      <stop offset="55%" stop-color="#0b111e"/>
+      <stop offset="100%" stop-color="#120b1a"/>
+    </linearGradient>
+    <radialGradient id="spCoral" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fb7185" stop-opacity="0.38"/>
+      <stop offset="65%" stop-color="#e11d48" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#e11d48" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="spTeal" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.36"/>
+      <stop offset="65%" stop-color="#0ea5e9" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="spGlass" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="spRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.44"/>
+      <stop offset="40%" stop-color="#fb7185" stop-opacity="0.45"/>
+      <stop offset="75%" stop-color="#2dd4bf" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.3"/>
+    </linearGradient>
+    <linearGradient id="spTitle" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fda4af"/>
+      <stop offset="50%" stop-color="#7dd3fc"/>
+      <stop offset="100%" stop-color="#5eead4"/>
+    </linearGradient>
+    <filter id="spShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="24" stdDeviation="24" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="640" fill="url(#spBg)"/>
+  <circle cx="240" cy="180" r="320" fill="url(#spCoral)"/>
+  <circle cx="1040" cy="460" r="340" fill="url(#spTeal)"/>
+
+  <g filter="url(#spShadow)">
+    <rect x="64" y="58" width="1152" height="524" rx="34" fill="url(#spGlass)" stroke="url(#spRim)" stroke-width="1.6"/>
+  </g>
+  <line x1="140" y1="60" x2="1140" y2="60" stroke="#ffffff" stroke-opacity="0.36" stroke-width="1.4"/>
+
+  <rect x="116" y="108" width="388" height="36" rx="18" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.18"/>
+  <circle cx="138" cy="126" r="5" fill="#34d399"/>
+  <text x="154" y="131" class="mono" font-size="13" font-weight="600" fill="#f1f5f9">TUBES AKA · SOAL NO. 45 · TRUE C++ WASM</text>
+
+  <rect x="936" y="108" width="228" height="36" rx="18" fill="#2dd4bf" fill-opacity="0.14" stroke="#2dd4bf" stroke-opacity="0.38"/>
+  <text x="1050" y="131" text-anchor="middle" class="mono" font-size="13" font-weight="700" fill="#5eead4">alexanderfrit/tubes-aka</text>
+
+  <text x="116" y="242" class="sans" font-size="68" font-weight="800" letter-spacing="-1.6" fill="url(#spTitle)">Grand Search Desk</text>
+  <text x="118" y="288" class="sans" font-size="25" font-weight="600" fill="#f8fafc">Linear Search (Iteratif) vs Binary Search (Rekursif)</text>
+  <text x="118" y="324" class="sans" font-size="18" font-weight="500" fill="#94a3b8">Strategy Pattern C++17 di Browser WebAssembly · Live Tracer WebGL2 · 119.390+ Reservasi Hotel</text>
+
+  <!-- Bottom Bento Row -->
+  <g transform="translate(116, 384)">
+    <rect x="0" y="0" width="244" height="136" rx="22" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.15"/>
+    <text x="20" y="38" class="sans" font-size="12.5" font-weight="600" fill="#94a3b8">SKALA PENGUJIAN</text>
+    <text x="20" y="80" class="mono" font-size="22" font-weight="700" fill="#f8fafc">1 – 500.000</text>
+    <text x="20" y="112" class="sans" font-size="13" fill="#cbd5e1">119.390 baris asli + bootstrap</text>
+  </g>
+
+  <g transform="translate(382, 384)">
+    <rect x="0" y="0" width="244" height="136" rx="22" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.15"/>
+    <text x="20" y="38" class="sans" font-size="12.5" font-weight="600" fill="#94a3b8">LINEAR WORST CASE</text>
+    <text x="20" y="80" class="mono" font-size="21" font-weight="700" fill="#fda4af">O(n) · 1,55 ms</text>
+    <text x="20" y="112" class="sans" font-size="13" fill="#cbd5e1">119.390 langkah berurutan</text>
+  </g>
+
+  <g transform="translate(648, 384)">
+    <rect x="0" y="0" width="244" height="136" rx="22" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.15"/>
+    <text x="20" y="38" class="sans" font-size="12.5" font-weight="600" fill="#94a3b8">BINARY WORST CASE</text>
+    <text x="20" y="80" class="mono" font-size="20" font-weight="700" fill="#5eead4">O(log n) · 324 ns</text>
+    <text x="20" y="112" class="sans" font-size="13" fill="#cbd5e1">17 langkah · 4.799× lebih cepat</text>
+  </g>
+
+  <g transform="translate(914, 384)">
+    <rect x="0" y="0" width="250" height="136" rx="22" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.15"/>
+    <text x="20" y="38" class="sans" font-size="12.5" font-weight="600" fill="#94a3b8">TITIK IMPAS ADR</text>
+    <text x="20" y="80" class="mono" font-size="22" font-weight="700" fill="#7dd3fc">k* ≈ 1.080</text>
+    <text x="20" y="112" class="sans" font-size="13" fill="#cbd5e1">Biaya sort terbayar di k &gt; k*</text>
+  </g>
+</svg>
